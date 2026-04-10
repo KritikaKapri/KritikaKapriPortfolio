@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { FaGithub } from "react-icons/fa";
-import { projects } from "../data/projects.js";
+import { projects } from "../data/Projects.js";
 
 function Projects() {
     const [openProject, setOpenProject] = useState(null);
