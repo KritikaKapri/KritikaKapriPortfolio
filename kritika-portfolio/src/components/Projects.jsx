@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { FaGithub } from "react-icons/fa";
-import { projects } from "../data/projects";
+import { projects } from "../data/projects.js";
 
 function Projects() {
     const [openProject, setOpenProject] = useState(null);
@@ -57,7 +57,9 @@ function Projects() {
                                         className="toggle-btn"
                                         onClick={() => toggleImages(project.id)}
                                     >
-                                        {openProject === project.id ? "Hide Screenshots" : "View Screenshots"}
+                                        {openProject === project.id
+                                            ? "Hide Screenshots"
+                                            : "View Screenshots"}
                                     </button>
                                 )}
                             </div>
